@@ -1,0 +1,16 @@
+# Віртуальне оточення
+venv/
+
+# Логи та backup-файли
+LOGS/*
+!LOGS/.gitkeep
+
+# OAuth токен
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
